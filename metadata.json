@@ -1,0 +1,6 @@
+{
+  "name": "Meeting AI — Assistente Inteligente de Reuniões",
+  "description": "Plataforma em português do Brasil para gestão de reuniões, transcrição estruturada, atas, plano de ação, agenda e chat com IA em runtime seguro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
